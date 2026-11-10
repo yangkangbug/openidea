@@ -1,3 +1,5 @@
+交接说明：[docs/rust-java-engine/HANDOFF.md](../../docs/rust-java-engine/HANDOFF.md)
+
 # java-engine
 
 Standalone Rust kernel for a subset of Java syntax, class-file signatures, and
